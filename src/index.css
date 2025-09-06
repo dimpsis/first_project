@@ -1,0 +1,7 @@
+body {
+
+    background-image: url('./components/assests/doodlebg.jpg');
+    /* Replace with your image name */
+    background-size: cover;
+    background-position: center;
+}
